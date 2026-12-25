@@ -81,7 +81,7 @@ The database consists of **11 relational tables**: `Employee`, `Customer`, `Invo
 ## How to Run This Project Locally
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com<your-username>/<your-repo-name>.git
+   git clone https://github.com/rdvishnoi/Digital-Music-Store-Sales-Analysis-SQL-Project.git
    ```
 2. **Initialize the Database:**
    * Open **pgAdmin 4** (or any PostgreSQL client) and create a database named `music_store`.
